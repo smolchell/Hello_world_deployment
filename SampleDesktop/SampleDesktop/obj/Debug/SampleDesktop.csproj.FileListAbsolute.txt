@@ -1,0 +1,10 @@
+C:\Users\mitch\source\repos\SampleDesktop\SampleDesktop\bin\Debug\SampleDesktop.exe.config
+C:\Users\mitch\source\repos\SampleDesktop\SampleDesktop\bin\Debug\SampleDesktop.exe
+C:\Users\mitch\source\repos\SampleDesktop\SampleDesktop\bin\Debug\SampleDesktop.pdb
+C:\Users\mitch\source\repos\SampleDesktop\SampleDesktop\obj\Debug\SampleDesktop.csprojAssemblyReference.cache
+C:\Users\mitch\source\repos\SampleDesktop\SampleDesktop\obj\Debug\SampleDesktop.Properties.Resources.resources
+C:\Users\mitch\source\repos\SampleDesktop\SampleDesktop\obj\Debug\SampleDesktop.csproj.GenerateResource.cache
+C:\Users\mitch\source\repos\SampleDesktop\SampleDesktop\obj\Debug\SampleDesktop.csproj.CoreCompileInputs.cache
+C:\Users\mitch\source\repos\SampleDesktop\SampleDesktop\obj\Debug\SampleDesktop.exe
+C:\Users\mitch\source\repos\SampleDesktop\SampleDesktop\obj\Debug\SampleDesktop.pdb
+C:\Users\mitch\source\repos\SampleDesktop\SampleDesktop\obj\Debug\SampleDesktop.Form1.resources

@@ -1,0 +1,6 @@
+C:\Users\mitch\source\repos\SampleDesktop\HelloWorld_1.2\bin\Debug\HelloWorld_1.2.msi
+C:\Users\mitch\source\repos\SampleDesktop\HelloWorld_1.2\bin\Debug\HelloWorld_1.2.wixpdb
+obj\Debug\Product.wixobj
+obj\Debug\HelloWorld_1.2.wixproj.BindContentsFileListnull.txt
+obj\Debug\HelloWorld_1.2.wixproj.BindOutputsFileListnull.txt
+obj\Debug\HelloWorld_1.2.wixproj.BindBuiltOutputsFileListnull.txt

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+	<Product Id="*" Name="HelloWorld_1.2" Language="1033" Version="1.0.0.0" Manufacturer="Mika_Ko" UpgradeCode="f4426b38-150d-48c7-9bc8-c22529b6c5f8">
+		<Package InstallerVersion="200" Compressed="yes" InstallScope="perMachine" />
+
+		<MajorUpgrade DowngradeErrorMessage="A newer version of [ProductName] is already installed." />
+		<MediaTemplate EmbedCab="yes"/>
+
+		<Feature Id="ProductFeature" Title="HelloWorld_1.2" Level="1">
+			<ComponentGroupRef Id="ProductComponents" />
+		</Feature>
+	</Product>
+
+	<Fragment>
+		<Directory Id="TARGETDIR" Name="SourceDir">
+			<Directory Id="ProgramFilesFolder">
+				<Directory Id="INSTALLFOLDER" Name="Sample_Desktop_Installer" />
+			</Directory>
+		</Directory>
+	</Fragment>
+
+	<Fragment>
+		<ComponentGroup Id="ProductComponents" Directory="INSTALLFOLDER">
+			<!-- TODO: Remove the comments around this Component element and the ComponentRef below in order to add resources to this installer. -->
+			<Component Id="SampleDesktop.exe" Guid="F4AF0F55-C577-41FB-AC64-0B64F450F04B">
+        <File Id="SampleDesktop.exe" Name="SampleDesktop.exe" Source="$(var.SampleDesktop.TargetDir)SampleDesktop.exe"></File>
+			</Component>
+		</ComponentGroup>
+	</Fragment>
+</Wix>
